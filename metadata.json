@@ -1,0 +1,5 @@
+{
+  "name": "StoreGuard",
+  "description": "StoreGuard is a digital safety platform designed to protect young users on Android devices by blocking unusual links, betting apps, and nudity-related content. It features AI-based filtering, app monitoring, and a comprehensive parental dashboard with analytics.",
+  "requestFramePermissions": []
+}
